@@ -1,0 +1,85 @@
+version: v0.4
+
+project:
+  name: "A Pair of Qubits or an AI Predictor? The main-text results"
+  description: |
+    Lean 4 and Mathlib proofs of the numbered results of the main text of "A Pair of Qubits or an
+    AI Predictor? When Predictive Intelligence Replaces or Complements Quantum Entanglement"
+    (H. Azari Soufiani, 2026). Alice and Bob play a cooperative game without
+    talking, and Alice holds an AI predictor: a forecast of Bob's answer or of his input, drawn
+    from a kernel. Quantum strategies are in the commuting-operator model (any state on any unital
+    C*-algebra), with the tensor-product model with density matrices stated where the paper names
+    it. Every "reached by one Bell pair" is proved on the Bell pair, with Alice measuring her
+    qubit and Bob his. Not formalized: the numerical values, figures, examples and case studies
+    of the paper.
+
+    The ten theorems of the Challenge (namespace QubitsOrAIPredictor):
+    - Theorem 3 (value alone): predictor_value_alone
+    - Corollary 4 (replace): predictor_matches_entanglement_iff
+    - Theorem 5 (the max law): max_law
+    - Theorem 6 (complements): predictor_complements_entanglement
+    - Theorem 7 (what a predictor adds), classical plans: predictor_gain_classical
+    - Theorem 7 (what a predictor adds), with a state: predictor_gain_quantum
+    - Theorem 7 (what a predictor adds), the last two claims: predictor_gain_quantum_lower
+    - Proposition 8 (perfect action prediction fails): perfect_action_prediction_fails
+    - Theorem 9 (the row-sum test): row_sum_test
+    - Theorem 10 (the exact test): exact_test
+  authors:
+    - "Hossein Azari Soufiani"
+  responsible_maintainers:
+    - "Hossein Azari Soufiani"
+  license: MIT
+
+classification:
+  arxiv: [quant-ph, cs.GT]
+  msc2020: [81P40, 91A27, 81P45]
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: "Claude Opus and Claude Fable (Anthropic), via Claude Code: the Lean proofs and their packaging. The statements and their faithfulness to the paper were set and checked by the author."
+
+review:
+  status: unchecked
+
+sources:
+  - title: "A Pair of Qubits or an AI Predictor? When Predictive Intelligence Replaces or Complements Quantum Entanglement"
+    type: paper
+    relationship: formalizes
+    contributors:
+      - name: "Hossein Azari Soufiani"
+        role: "author of the paper"
+    author_endorsement: participated
+  - title: "Proposed Experiment to Test Local Hidden-Variable Theories (Clauser, Horne, Shimony, Holt, Phys. Rev. Lett. 23, 880, 1969)"
+    type: paper
+    relationship: background
+  - title: "Quantum generalizations of Bell's inequality (Cirel'son, Lett. Math. Phys. 4, 93, 1980)"
+    type: paper
+    relationship: background
+  - title: "Consequences and Limits of Nonlocal Strategies (Cleve, Høyer, Toner, Watrous, CCC 2004)"
+    type: paper
+    relationship: background
+  - title: "Non-local setting and outcome information for violation of Bell's inequality (Pawłowski, Kofler, Paterek, Seevinck, Brukner, New J. Phys. 12, 083051, 2010)"
+    type: paper
+    relationship: background
+  - title: "Arbitrarily Small Amount of Measurement Independence Is Sufficient to Manifest Quantum Nonlocality (Pütz, Rosset, Barnea, Liang, Gisin, Phys. Rev. Lett. 113, 190402, 2014)"
+    type: paper
+    relationship: background
+  - title: "Biased nonlocal quantum games (Lawson, Linden, Popescu, arXiv:1011.6245, 2010)"
+    type: paper
+    relationship: background
+  - title: "Nonlocal Teams and Information Structures (Baruah, Teli, Kulkarni, arXiv:2606.08645, 2026)"
+    type: paper
+    relationship: background
+  - title: "Éléments d'une théorie générale des chaînes simples constantes de Markoff (Doeblin, Ann. Sci. École Norm. Sup. 57, 61, 1940)"
+    type: paper
+    relationship: background
+  - title: "Equivalent Comparisons of Experiments (Blackwell, Ann. Math. Statist. 24, 265, 1953)"
+    type: paper
+    relationship: background
+  - title: "Über monotone Matrixfunktionen (Löwner, Math. Z. 38, 177, 1934)"
+    type: paper
+    relationship: background
+  - title: "Beiträge zur Störungstheorie der Spektralzerlegung (Heinz, Math. Ann. 123, 415, 1951)"
+    type: paper
+    relationship: background

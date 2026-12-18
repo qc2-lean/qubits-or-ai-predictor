@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this formalization, please cite the paper."
+title: "A Pair of Qubits or an AI Predictor? Lean formalization"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/qc2-lean/qubits-or-ai-predictor"
+authors:
+  - family-names: "Azari Soufiani"
+    given-names: "Hossein"
+    affiliation: "Quantum Coherence Capital (QC2 LLC)"
+preferred-citation:
+  type: article
+  title: "A Pair of Qubits or an AI Predictor? When Predictive Intelligence Replaces or Complements Quantum Entanglement"
+  authors:
+    - family-names: "Azari Soufiani"
+      given-names: "Hossein"
+      affiliation: "Quantum Coherence Capital (QC2 LLC)"
+  year: 2026

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QubitsOrAIPredictor.predictor_value_alone",
+    "QubitsOrAIPredictor.predictor_matches_entanglement_iff",
+    "QubitsOrAIPredictor.max_law",
+    "QubitsOrAIPredictor.predictor_complements_entanglement",
+    "QubitsOrAIPredictor.predictor_gain_classical",
+    "QubitsOrAIPredictor.predictor_gain_quantum",
+    "QubitsOrAIPredictor.predictor_gain_quantum_lower",
+    "QubitsOrAIPredictor.perfect_action_prediction_fails",
+    "QubitsOrAIPredictor.row_sum_test",
+    "QubitsOrAIPredictor.exact_test"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

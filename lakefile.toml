@@ -1,0 +1,30 @@
+name = "QubitsOrAIPredictor"
+version = "1.0.0"
+description = "Lean formalization of the main-text results of \"A Pair of Qubits or an AI Predictor?\""
+keywords = ["quantum", "entanglement", "nonlocal games", "CHSH", "prediction"]
+defaultTargets = ["QubitsOrAIPredictor", "Challenge", "Solution"]
+license = "MIT"
+homepage = "https://github.com/qc2-lean/qubits-or-ai-predictor"
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+# Mathlib's header linter accepts only Mathlib's own (Apache) license line; this package is MIT.
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "QubitsOrAIPredictor"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
