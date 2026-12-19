@@ -27,7 +27,7 @@ All names are in the namespace `QubitsOrAIPredictor`.
 | Theorem 7, what a predictor adds | Classical plans: `V_C ≤ V_P(K) ≤ δ V_C + (1 − δ) V_P(id)` | `predictor_gain_classical` | proved¹ |
 | | With a state: `V_Q ≤ V_PQ(K) ≤ δ V_Q + (1 − δ) V_PQ(id)`, on each fixed state and over all finite-dimensional states | `predictor_gain_quantum` | proved |
 | | `V_PQ(K) ≥ V_P(K)`; a perfect forecast of Bob's input leaves a state nothing to add | `predictor_gain_quantum_lower` | proved |
-| Proposition 8, perfect action prediction fails | In the game `G_h`, a forecast of Bob's answer, even a perfect one, adds nothing, alone or to any state; a perfect forecast of his input wins surely | `perfect_action_prediction_fails` | proved¹ |
+| Proposition 8, perfect action prediction fails | In the game `G_h`, a forecast of Bob's answer, even a perfect one, adds nothing: alone the value stays `3/4`; with a state the best value stays `(2 + √2)/4`, in the commuting-operator and tensor-product models, reached by one Bell pair that ignores the forecast. A perfect forecast of his input wins surely | `perfect_action_prediction_fails` | proved¹ |
 | Theorem 9, the row-sum test | XOR games: a forecast of Bob's answer adds at most `(1 − δ) R_A/2`, classically, on each fixed state and over all finite-dimensional states; nothing when every row sum is zero | `row_sum_test` | proved¹ |
 | Theorem 10, the exact test | CHSH with a flip-symmetric kernel of Bob's answer plus any state: the exact value, reached by one Bell pair, and when a Bell pair adds to the predictor | `exact_test` | proved¹ |
 

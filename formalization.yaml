@@ -55,22 +55,27 @@ sources:
     relationship: background
   - title: "Quantum generalizations of Bell's inequality (Cirel'son, Lett. Math. Phys. 4, 93, 1980)"
     type: paper
-    relationship: background
+    relationship: formalizes
+    note: "Tsirelson's bound (2 + √2)/4 for CHSH on every state and the measurements that reach it: the second and third parts of Corollary 4 (predictor_matches_entanglement_iff)."
   - title: "Consequences and Limits of Nonlocal Strategies (Cleve, Høyer, Toner, Watrous, CCC 2004)"
     type: paper
     relationship: background
   - title: "Non-local setting and outcome information for violation of Bell's inequality (Pawłowski, Kofler, Paterek, Seevinck, Brukner, New J. Phys. 12, 083051, 2010)"
     type: paper
-    relationship: background
+    relationship: formalizes
+    note: "The value (1 + p)/2 of a classical CHSH strategy with a forecast right with probability p: Theorem 3 (predictor_value_alone)."
   - title: "Arbitrarily Small Amount of Measurement Independence Is Sufficient to Manifest Quantum Nonlocality (Pütz, Rosset, Barnea, Liang, Gisin, Phys. Rev. Lett. 113, 190402, 2014)"
     type: paper
-    relationship: background
+    relationship: formalizes
+    note: "The value (1 + p)/2 of Theorem 3 (predictor_value_alone), as a measurement-dependence bound."
   - title: "Biased nonlocal quantum games (Lawson, Linden, Popescu, arXiv:1011.6245, 2010)"
     type: paper
-    relationship: background
+    relationship: adapts
+    note: "Their value of biased CHSH games gives the value of Theorem 6 (predictor_complements_entanglement) once the forecast is given; the formalization proves it for every state in the commuting-operator model, with shared coins."
   - title: "Nonlocal Teams and Information Structures (Baruah, Teli, Kulkarni, arXiv:2606.08645, 2026)"
     type: paper
-    relationship: background
+    relationship: independently-proves
+    note: "Their value for one fixed Bell state with qubit measurements is the special case of Theorem 5 (max_law), which is proved here for every state."
   - title: "Éléments d'une théorie générale des chaînes simples constantes de Markoff (Doeblin, Ann. Sci. École Norm. Sup. 57, 61, 1940)"
     type: paper
     relationship: background
