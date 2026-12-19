@@ -24,12 +24,13 @@ open scoped Kronecker Matrix.Norms.L2Operator MatrixOrder ComplexOrder InnerProd
 
 /-! ## The results of the main text -/
 
-/-- **Theorem 3 (value alone; known: Pawłowski et al., Pütz et al.).** In either case, every
-classical plan, with any coins (a seed of any law), wins with probability at most `(1 + p)/2`, and
-this is reached: in case 1 Bob answers `b = y` and Alice copies the forecast when `x = 0` and
-answers `0` when `x = 1`; in case 2 Bob answers `0` and Alice answers `0` when `x = 0` and copies
-the forecast when `x = 1`. The average over the seed is Lean's Bochner integral, which is `0` when
-the integrand is not integrable, so the plans need not be assumed measurable. -/
+/-- **Theorem 3 (value alone; known: Pawłowski et al., Pütz et al.).** Let the forecast be right
+with probability `p`, where `1/2 ≤ p ≤ 1`. In either case, every classical plan, with any coins (a
+seed of any law), wins with probability at most `(1 + p)/2`, and this is reached: in case 1 Bob
+answers `b = y` and Alice copies the forecast when `x = 0` and answers `0` when `x = 1`; in case 2
+Bob answers `0` and Alice answers `0` when `x = 0` and copies the forecast when `x = 1`. The average
+over the seed is Lean's Bochner integral, which is `0` when the integrand is not integrable, so the
+plans need not be assumed measurable. -/
 theorem predictor_value_alone {p : ℝ} (hp : 1 / 2 ≤ p) (hp1 : p ≤ 1) :
     (∀ k : Case, V k p = (1 + p) / 2) ∧
     (∀ (k : Case) {Ω : Type*} [MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω)
@@ -40,10 +41,11 @@ theorem predictor_value_alone {p : ℝ} (hp : 1 / 2 ≤ p) (hp1 : p ≤ 1) :
   exact ⟨fun k => V_eq k hp hp1, fun k _ _ μ _ f g => forecast_bound_coins k hp hp1 μ f g,
     winProb_plan_answer p, winProb_plan_bit p⟩
 
-/-- **Corollary 4 (replace).** In either case the AI predictor does at least as well as a Bell
-pair, or any shared state, exactly when `(1 + p)/2 ≥ (2 + √2)/4`, that is `p ≥ 1/√2`. The second
-part is Tsirelson's bound for every state, and the third that one Bell pair reaches it, with
-Alice's measurements on her qubit (`a ⊗ I`) and Bob's on his (`I ⊗ b`). -/
+/-- **Corollary 4 (replace).** Let the forecast be right with probability `p`, where
+`1/2 ≤ p ≤ 1`. In either case the AI predictor does at least as well as a Bell pair, or any shared
+state, exactly when `(1 + p)/2 ≥ (2 + √2)/4`, that is `p ≥ 1/√2`. The second part is Tsirelson's
+bound for every state, and the third that one Bell pair reaches it, with Alice's measurements on
+her qubit (`a ⊗ I`) and Bob's on his (`I ⊗ b`). -/
 theorem predictor_matches_entanglement_iff {p : ℝ} (hp : 1 / 2 ≤ p) (hp1 : p ≤ 1) :
     (∀ k : Case, (2 + Real.sqrt 2) / 4 ≤ V k p ↔ 1 / Real.sqrt 2 ≤ p) ∧
     (∀ {A : Type*} [CStarAlgebra A] [PartialOrder A] [StarOrderedRing A] (ω : A →ₗ[ℝ] ℝ),
@@ -284,8 +286,8 @@ flip-symmetric kernel `K` plus any shared state, the best winning probability is
 `(1 + p̄)/2 + ¼ max_{0 ≤ C ≤ 1} [E (C − Γ)⁺ − (1 − √(1 − C²))]`, `p̄ = (1 + η(K))/2`, in the same
 generality as Theorem 5 (commuting-operator model, tensor-product model with density matrices,
 shared coins of any law, averaged by Lean's Bochner integral), reached by one Bell pair with local
-measurements. The predictor alone wins at best `V_P^A(K) = (1 + p̄)/2` (the first conjunct; this
-holds for every kernel). So a Bell pair adds to the predictor exactly when
+measurements. The predictor alone wins at best `V_P^A(K) = (1 + p̄)/2` (the first conjunct, for the
+same flip-symmetric kernel `K`). So a Bell pair adds to the predictor exactly when
 `E (C − Γ)⁺ > 1 − √(1 − C²)` for some `C ∈ (0, 1]`. -/
 theorem exact_test {Z : Type*} [Fintype Z] [DecidableEq Z] {K : Bool → Z → ℝ} (hK : IsChannel K)
     {σ : Z → Z} (hσ : FlipSymm K σ) :

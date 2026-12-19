@@ -20,8 +20,8 @@ All names are in the namespace `QubitsOrAIPredictor`.
 
 | Paper | Claim | Lean theorem | Status |
 |---|---|---|---|
-| Theorem 3, value alone | In CHSH, every classical plan with a forecast right with probability `p`, with coins of any law, wins at most `(1 + p)/2`; the paper's plans reach it | `predictor_value_alone` | proved |
-| Corollary 4, replace | The predictor matches any shared state exactly when `p ≥ 1/√2`; Tsirelson's bound for any state; one Bell pair reaches it | `predictor_matches_entanglement_iff` | proved |
+| Theorem 3, value alone | In CHSH, every classical plan with a forecast right with probability `p` (`1/2 ≤ p ≤ 1`), with coins of any law, wins at most `(1 + p)/2`; the paper's plans reach it | `predictor_value_alone` | proved |
+| Corollary 4, replace | For `1/2 ≤ p ≤ 1`, the predictor matches any shared state exactly when `p ≥ 1/√2`; Tsirelson's bound for any state; one Bell pair reaches it | `predictor_matches_entanglement_iff` | proved |
 | Theorem 5, the max law | Forecast of Bob's answer plus any state: the best is `max{(2 + √2)/4, (1 + p)/2}`, reached by one Bell pair | `max_law` | proved |
 | Theorem 6, complements | Forecast of Bob's private bit plus any state: the best is `(1 + √(p² + (1 − p)²))/2`, reached by one Bell pair, above both other values for `1/2 < p < 1` | `predictor_complements_entanglement` | proved |
 | Theorem 7, what a predictor adds | Classical plans: `V_C ≤ V_P(K) ≤ δ V_C + (1 − δ) V_P(id)` | `predictor_gain_classical` | proved¹ |
